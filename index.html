@@ -290,5 +290,19 @@ function getFortune() {
   document.getElementById('fortune').innerText = fortunes[number];
 }
 </script>
+<h2>Coin Flip!</h2>
+<p id="coin" style="font-size: 60px;">🪙</p>
+<button onclick="flipCoin()">Flip Coin!</button>
+
+<script>
+function flipCoin() {
+  let number = Math.floor(Math.random() * 2);
+  if (number === 0) {
+    document.getElementById('coin').innerText = "HEADS! 👑";
+  } else {
+    document.getElementById('coin').innerText = "TAILS! 🐍";
+  }
+}
+</script>
 </body>
 </html>
