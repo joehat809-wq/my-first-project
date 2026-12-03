@@ -151,5 +151,25 @@ function playRPS(player) {
   document.getElementById('rpsResult').innerText = result;
 }
 </script>
+<h2>My Calculator!</h2>
+<input type="number" id="num1" placeholder="First number">
+<input type="number" id="num2" placeholder="Second number">
+<br><br>
+<button onclick="addNumbers()">Add Them!</button>
+<button onclick="multiplyNumbers()">Multiply Them!</button>
+<p id="calcResult"></p>
+
+<script>
+function addNumbers() {
+  let a = Number(document.getElementById('num1').value);
+  let b = Number(document.getElementById('num2').value);
+  document.getElementById('calcResult').innerText = "Answer: " + (a + b);
+}
+function multiplyNumbers() {
+  let a = Number(document.getElementById('num1').value);
+  let b = Number(document.getElementById('num2').value);
+  document.getElementById('calcResult').innerText = "Answer: " + (a * b);
+}
+</script>
 </body>
 </html>
