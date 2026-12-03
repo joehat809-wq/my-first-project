@@ -335,6 +335,19 @@ function checkAnswer(answer) {
 <h2>Your Lucky Number!</h2>
 <p>Click to find your lucky number!</p>
 <button onclick="alert('Your Lucky Number is ' + Math.floor(Math.random() * 100) + '! 🍀')">Get My Lucky Number!</button>
-  
+<h2>Password Generator!</h2>
+<p>Make a super secret password!</p>
+<button onclick="makePassword()">Make My Password!</button>
+
+<script>
+function makePassword() {
+  let chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890";
+  let pass = "";
+  for (let i = 0; i < 6; i++) {
+    pass += chars[Math.floor(Math.random() * chars.length)];
+  }
+  alert("Your password is: " + pass + " 🔑");
+}
+</script>
 </body>
 </html>
