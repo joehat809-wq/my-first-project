@@ -316,5 +316,21 @@ function changeMood(face) {
   document.getElementById('mood').innerText = face;
 }
 </script>
+<h2>Super Quiz!</h2>
+<p>What is 5 + 5?</p>
+<p id="quizResult">Pick an answer!</p>
+<button onclick="checkQuiz('9')">9</button>
+<button onclick="checkQuiz('10')">10</button>
+<button onclick="checkQuiz('11')">11</button>
+
+<script>
+function checkQuiz(answer) {
+  if (answer === '10') {
+    document.getElementById('quizResult').innerText = "CORRECT! 🎉 You are a GENIUS!";
+  } else {
+    document.getElementById('quizResult').innerText = "WRONG! Try again! 😢";
+  }
+}
+</script>
 </body>
 </html>
