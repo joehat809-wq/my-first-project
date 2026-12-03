@@ -262,5 +262,16 @@ function rollDice() {
   document.getElementById('diceResult').innerText = dice[number];
 }
 </script>
+<h2>Confetti Party!</h2>
+<button onclick="partyTime()">Throw Confetti!</button>
+<p id="confetti"></p>
+
+<script>
+function partyTime() {
+  let party = "🎉 🎊 ✨ 🎈 🎆 🎉 🎊 ✨ 🎈 🎆";
+  document.getElementById('confetti').innerText = party;
+  alert("HAPPY PARTY JOE!!!");
+}
+</script>
 </body>
 </html>
