@@ -171,5 +171,24 @@ function multiplyNumbers() {
   document.getElementById('calcResult').innerText = "Answer: " + (a * b);
 }
 </script>
+<h2>Magic 8 Ball!</h2>
+<p>Ask a question in your mind...</p>
+<button onclick="shakeBall()">Shake The Ball!</button>
+<p id="magicAnswer"></p>
+
+<script>
+function shakeBall() {
+  let answers = [
+    "Yes! Definitely!",
+    "No way!",
+    "Maybe... Ask again!",
+    "Of course! You are awesome!",
+    "Hmm... I think YES!",
+    "Not today, try tomorrow!"
+  ];
+  let random = Math.floor(Math.random() * answers.length);
+  document.getElementById('magicAnswer').innerText = answers[random];
+}
+</script>
 </body>
 </html>
