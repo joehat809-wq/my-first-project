@@ -74,5 +74,15 @@ function askName() {
   document.getElementById('welcome').innerText = "Welcome " + name + "! Joe is the BEST coder!";
 }
 </script>
+<h2>Magic Colors!</h2>
+<button onclick="changeColor()">Change My Color!</button>
+
+<script>
+function changeColor() {
+  let colors = ["yellow", "lightblue", "lightgreen", "pink", "orange", "purple", "lightcoral"];
+  let random = Math.floor(Math.random() * colors.length);
+  document.body.style.backgroundColor = colors[random];
+}
+</script>
 </body>
 </html>
