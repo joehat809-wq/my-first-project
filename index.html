@@ -273,5 +273,22 @@ function partyTime() {
   alert("HAPPY PARTY JOE!!!");
 }
 </script>
+<h2>Fortune Cookie!</h2>
+<p id="fortune">Click to get your fortune!</p>
+<button onclick="getFortune()">Open Cookie!</button>
+
+<script>
+function getFortune() {
+  let fortunes = [
+    "You will have a GREAT day!",
+    "You are a SUPER CODER!",
+    "Something AWESOME will happen!",
+    "You will eat yummy food today!",
+    "You are the BEST!"
+  ];
+  let number = Math.floor(Math.random() * 5);
+  document.getElementById('fortune').innerText = fortunes[number];
+}
+</script>
 </body>
 </html>
