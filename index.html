@@ -130,5 +130,26 @@ function guessGame() {
   }
 }
 </script>
+<h2>Rock Paper Scissors!</h2>
+<button onclick="playRPS('Rock')">Rock</button>
+<button onclick="playRPS('Paper')">Paper</button>
+<button onclick="playRPS('Scissors')">Scissors</button>
+<p id="rpsResult"></p>
+
+<script>
+function playRPS(player) {
+  let choices = ["Rock", "Paper", "Scissors"];
+  let computer = choices[Math.floor(Math.random() * 3)];
+  let result = "";
+  if (player === computer) {
+    result = "It's a Tie! You both picked " + player;
+  } else if ((player === "Rock" && computer === "Scissors") || (player === "Paper" && computer === "Rock") || (player === "Scissors" && computer === "Paper")) {
+    result = "YOU WIN! You picked " + player + ", Computer picked " + computer;
+  } else {
+    result = "You Lose! You picked " + player + ", Computer picked " + computer;
+  }
+  document.getElementById('rpsResult').innerText = result;
+}
+</script>
 </body>
 </html>
