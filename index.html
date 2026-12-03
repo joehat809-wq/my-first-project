@@ -115,5 +115,20 @@ function tellJoke() {
   document.getElementById('joke').innerText = jokes[random];
 }
 </script>
+<h2>Guess The Number Game!</h2>
+<button onclick="guessGame()">Play Guessing Game!</button>
+<p id="gameResult"></p>
+
+<script>
+function guessGame() {
+  let secret = Math.floor(Math.random() * 10) + 1;
+  let guess = prompt("Guess a number from 1 to 10!");
+  if (guess == secret) {
+    document.getElementById('gameResult').innerText = "YOU WIN! The number was " + secret + "!";
+  } else {
+    document.getElementById('gameResult').innerText = "Nope! You guessed " + guess + ", but it was " + secret + "! Try again!";
+  }
+}
+</script>
 </body>
 </html>
