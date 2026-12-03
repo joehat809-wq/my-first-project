@@ -224,5 +224,32 @@ function checkAnswer(answer) {
   }
 }
 </script>
+<h2>My Stopwatch!</h2>
+<p id="stopwatch">0 seconds</p>
+<button onclick="startTimer()">Start!</button>
+<button onclick="stopTimer()">Stop!</button>
+<button onclick="resetTimer()">Reset!</button>
+
+<script>
+let seconds = 0;
+let timer = null;
+function startTimer() {
+  if (timer === null) {
+    timer = setInterval(function() {
+      seconds = seconds + 1;
+      document.getElementById('stopwatch').innerText = seconds + " seconds";
+    }, 1000);
+  }
+}
+function stopTimer() {
+  clearInterval(timer);
+  timer = null;
+}
+function resetTimer() {
+  stopTimer();
+  seconds = 0;
+  document.getElementById('stopwatch').innerText = "0 seconds";
+}
+</script>
 </body>
 </html>
