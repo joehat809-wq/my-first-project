@@ -304,5 +304,17 @@ function flipCoin() {
   }
 }
 </script>
+<h2>How Do You Feel?</h2>
+<p id="mood" style="font-size: 60px;">😐</p>
+<button onclick="changeMood('😀')">Happy</button>
+<button onclick="changeMood('😢')">Sad</button>
+<button onclick="changeMood('😡')">Angry</button>
+<button onclick="changeMood('😴')">Sleepy</button>
+
+<script>
+function changeMood(face) {
+  document.getElementById('mood').innerText = face;
+}
+</script>
 </body>
 </html>
