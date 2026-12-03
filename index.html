@@ -98,5 +98,22 @@ function toggleDark() {
   }
 }
 </script>
+<h2>Joke Machine!</h2>
+<button onclick="tellJoke()">Tell Me A Joke!</button>
+<p id="joke"></p>
+
+<script>
+function tellJoke() {
+  let jokes = [
+    "Why did the computer go to the doctor? Because it had a virus!",
+    "Why do programmers prefer dark mode? Because light attracts bugs!",
+    "What do you call a fish without eyes? A fsh!",
+    "Why did Joe learn to code? Because he is the BEST coder!",
+    "Why did the cookie go to the doctor? Because it felt crumby!"
+  ];
+  let random = Math.floor(Math.random() * jokes.length);
+  document.getElementById('joke').innerText = jokes[random];
+}
+</script>
 </body>
 </html>
