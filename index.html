@@ -208,5 +208,21 @@ function addTask() {
   }
 }
 </script>
+<h2>The Joe Quiz!</h2>
+<p>What is Joe's favourite food?</p>
+<button onclick="checkAnswer('Pizza')">Pizza</button>
+<button onclick="checkAnswer('Rice')">Rice</button>
+<button onclick="checkAnswer('Burger')">Burger</button>
+<p id="quizResult"></p>
+
+<script>
+function checkAnswer(answer) {
+  if (answer === "Rice") {
+    document.getElementById('quizResult').innerText = "CORRECT! You know Joe!";
+  } else {
+    document.getElementById('quizResult').innerText = "Nope! Try again! Joe loves something else!";
+  }
+}
+</script>
 </body>
 </html>
