@@ -450,5 +450,17 @@ function checkMath() {
   }
 }
 </script>
+<h2>Emoji Rain!</h2>
+<p>Make it rain emojis!</p>
+<button onclick="emojiRain()">Make It Rain! 🌧️</button>
+<p id="rain">...</p>
+
+<script>
+function emojiRain() {
+  let emojis = ["🎉", "⭐", "🔥", "🍕", "⚽", "💎"];
+  let pick = emojis[Math.floor(Math.random() * emojis.length)];
+  document.getElementById("rain").innerText = pick + pick + pick + pick + pick + pick + pick + pick + pick + pick;
+}
+</script>
 </body>
 </html>
