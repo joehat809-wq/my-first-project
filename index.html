@@ -462,5 +462,20 @@ function emojiRain() {
   document.getElementById("rain").innerText = pick + pick + pick + pick + pick + pick + pick + pick + pick + pick;
 }
 </script>
+<h2>Secret Password!</h2>
+<p>Guess the secret password!</p>
+<input type="text" id="password" placeholder="Type password...">
+<button onclick="checkPassword()">Unlock!</button>
+
+<script>
+function checkPassword() {
+  let pass = document.getElementById("password").value;
+  if (pass == "joe") {
+    alert("UNLOCKED! WELCOME JOE! 🎉🔓");
+  } else {
+    alert("WRONG PASSWORD! 🔒");
+  }
+}
+</script>
 </body>
 </html>
