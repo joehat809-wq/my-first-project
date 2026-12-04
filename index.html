@@ -365,5 +365,17 @@ function hideMessage() {
 <button onclick="document.body.style.backgroundColor='lightblue'">Blue!</button>
 <button onclick="document.body.style.backgroundColor='lightpink'">Pink!</button>
 <button onclick="document.body.style.backgroundColor='lightgreen'">Green!</button>
+
+<h2>Click Counter!</h2>
+<p>You clicked: <span id="clickCount">0</span> times!</p>
+<button onclick="countClick()">CLICK ME!</button>
+
+<script>
+let clicks = 0;
+function countClick() {
+  clicks = clicks + 1;
+  document.getElementById("clickCount").innerText = clicks;
+}
+</script>
 </body>
 </html>
