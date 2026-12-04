@@ -434,5 +434,21 @@ function calcAge() {
 <button onclick="alert('MEOW MEOW! 🐱')">🐱 Cat</button>
 <button onclick="alert('MOOO! 🐄')">🐄 Cow</button>
 <button onclick="alert('ROAR!!! 🦁')">🦁 Lion</button>
+
+<h2>Math Quiz!</h2>
+<p>What is 5 + 5?</p>
+<input type="number" id="mathAnswer" placeholder="Your answer...">
+<button onclick="checkMath()">Check!</button>
+
+<script>
+function checkMath() {
+  let answer = document.getElementById("mathAnswer").value;
+  if (answer == 10) {
+    alert("CORRECT! YOU ARE A MATH GENIUS! 🧮🎉");
+  } else {
+    alert("Nope! Try again! 🤔");
+  }
+}
+</script>
 </body>
 </html>
