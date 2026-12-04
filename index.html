@@ -505,5 +505,17 @@ function calcDays() {
   document.getElementById("daysResult").innerText = "🎂 You are " + days + " days old! WOW!";
 }
 </script>
+<h2>Pet Name Generator!</h2>
+<p>Need a name for your pet?</p>
+<button onclick="petName()">Get Pet Name!</button>
+<p id="petResult">...</p>
+
+<script>
+function petName() {
+  let names = ["Biscuit 🍪", "Peanut 🥜", "Mochi 🍡", "Shadow 🐾", "Cookie 🍪", "Bubbles 🫧", "Simba 🦁", "Luna 🌙"];
+  let pick = names[Math.floor(Math.random() * names.length)];
+  document.getElementById("petResult").innerText = "🐶 Your pet name is " + pick + "!";
+}
+</script>
 </body>
 </html>
