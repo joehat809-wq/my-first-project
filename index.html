@@ -517,5 +517,19 @@ function petName() {
   document.getElementById("petResult").innerText = "🐶 Your pet name is " + pick + "!";
 }
 </script>
+<h2>What Should I Wear?</h2>
+<p>Can't decide what to wear?</p>
+<button onclick="pickOutfit()">Pick My Outfit!</button>
+<p id="outfitResult">...</p>
+
+<script>
+function pickOutfit() {
+  let tops = ["Red T-Shirt 👕", "Blue Hoodie 🧥", "Green Jersey ⚽", "Yellow Shirt 👔", "Black Jacket 🖤"];
+  let bottoms = ["Jeans 👖", "Shorts 🩳", "Joggers 🏃", "Cargo Pants 👖"];
+  let pickTop = tops[Math.floor(Math.random() * tops.length)];
+  let pickBottom = bottoms[Math.floor(Math.random() * bottoms.length)];
+  document.getElementById("outfitResult").innerText = "👕 Wear " + pickTop + " + " + pickBottom + "!";
+}
+</script>
 </body>
 </html>
