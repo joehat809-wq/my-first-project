@@ -382,5 +382,17 @@ function countClick() {
 <button onclick="alert('Dog says: WOOF WOOF! 🐶')">Dog</button>
 <button onclick="alert('Cat says: MEOW! 🐱')">Cat</button>
 <button onclick="alert('Cow says: MOOO! 🐮')">Cow</button>
+
+<h2>Fortune Teller!</h2>
+<p>What does your future hold?</p>
+<button onclick="tellFortune()">Tell My Fortune!</button>
+
+<script>
+function tellFortune() {
+  let fortunes = ["You will be RICH! 💰", "You will be a SUPERSTAR! ⭐", "You will eat lots of PIZZA! 🍕", "You will be the BEST CODER EVER! 💻"];
+  let pick = fortunes[Math.floor(Math.random() * fortunes.length)];
+  alert(pick);
+}
+</script>
 </body>
 </html>
