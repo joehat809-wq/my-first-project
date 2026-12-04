@@ -400,5 +400,20 @@ function tellFortune() {
 <p>My favorite game is: <b>Football! ⚽</b></p>
 <p>I am the: <b>BEST CODER EVER! 💻🔥</b></p>
 <button onclick="alert('JOE IS AWESOME! 🎉🎉🎉')">Click For A Surprise!</button>
+
+<h2>Superhero Name Generator!</h2>
+<p>What is YOUR superhero name?</p>
+<button onclick="makeHero()">Give Me My Superhero Name!</button>
+<p>You are: <span id="heroName">???</span></p>
+
+<script>
+function makeHero() {
+  let first = ["Captain", "Super", "Mega", "Doctor", "Amazing"];
+  let second = ["Thunder", "Shadow", "Lightning", "Fire", "Ninja"];
+  let pick1 = first[Math.floor(Math.random() * first.length)];
+  let pick2 = second[Math.floor(Math.random() * second.length)];
+  document.getElementById("heroName").innerText = pick1 + " " + pick2 + "!";
+}
+</script>
 </body>
 </html>
