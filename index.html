@@ -477,5 +477,20 @@ function checkPassword() {
   }
 }
 </script>
+<h2>BMI Calculator!</h2>
+<p>Type your weight (kg) and height (m)</p>
+<input type="number" id="weight" placeholder="Weight in kg...">
+<input type="number" id="height" placeholder="Height in m... e.g. 1.5">
+<button onclick="calcBMI()">Calculate BMI!</button>
+<p id="bmiResult">...</p>
+
+<script>
+function calcBMI() {
+  let w = document.getElementById("weight").value;
+  let h = document.getElementById("height").value;
+  let bmi = w / (h * h);
+  document.getElementById("bmiResult").innerText = "Your BMI is " + Math.round(bmi) + "! 💪";
+}
+</script>
 </body>
 </html>
