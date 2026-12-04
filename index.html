@@ -349,5 +349,16 @@ function makePassword() {
   alert("Your password is: " + pass + " 🔑");
 }
 </script>
+<h2>Secret Message!</h2>
+<p>Type a secret message!</p>
+<input type="text" id="secretInput" placeholder="Type here...">
+<button onclick="hideMessage()">Make It Secret!</button>
+
+<script>
+function hideMessage() {
+  let msg = document.getElementById("secretInput").value;
+  alert("Your secret is: " + msg + " 🤫 Shhh!");
+}
+</script>
 </body>
 </html>
