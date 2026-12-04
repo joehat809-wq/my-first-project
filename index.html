@@ -415,5 +415,18 @@ function makeHero() {
   document.getElementById("heroName").innerText = pick1 + " " + pick2 + "!";
 }
 </script>
+<h2>Age Calculator!</h2>
+<p>What year were you born?</p>
+<input type="number" id="birthYear" placeholder="Type year...">
+<button onclick="calcAge()">How Old Am I?</button>
+<p id="ageResult">...</p>
+
+<script>
+function calcAge() {
+  let year = document.getElementById("birthYear").value;
+  let age = 2026 - year;
+  document.getElementById("ageResult").innerText = "You are " + age + " years old! 🎂";
+}
+</script>
 </body>
 </html>
