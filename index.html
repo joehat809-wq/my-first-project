@@ -492,5 +492,18 @@ function calcBMI() {
   document.getElementById("bmiResult").innerText = "Your BMI is " + Math.round(bmi) + "! 💪";
 }
 </script>
+<h2>Age In Days!</h2>
+<p>How many days have you been alive?</p>
+<input type="number" id="ageYears" placeholder="How old are you?">
+<button onclick="calcDays()">Calculate!</button>
+<p id="daysResult">...</p>
+
+<script>
+function calcDays() {
+  let age = document.getElementById("ageYears").value;
+  let days = age * 365;
+  document.getElementById("daysResult").innerText = "🎂 You are " + days + " days old! WOW!";
+}
+</script>
 </body>
 </html>
